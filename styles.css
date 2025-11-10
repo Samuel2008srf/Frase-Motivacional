@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, hsl(220, 30%, 8%), hsl(220, 25%, 15%));
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    color: hsl(180, 100%, 90%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+}
+
+.banner-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1rem;
+    border: 2px solid hsla(180, 100%, 50%, 0.3);
+    background: hsl(220, 20%, 15%);
+    padding: 3rem;
+    margin-bottom: 2rem;
+    box-shadow: 
+        0 0 20px hsla(180, 100%, 50%, 0.3),
+        0 0 40px hsla(180, 100%, 50%, 0.2),
+        inset 0 0 20px hsla(180, 100%, 50%, 0.1);
+}
+
+.banner-text {
+    font-size: 3rem;
+    font-weight: bold;
+    color: hsl(180, 100%, 50%);
+    text-shadow: 
+        0 0 10px hsla(180, 100%, 50%, 0.8),
+        0 0 20px hsla(180, 100%, 50%, 0.6),
+        0 0 30px hsla(180, 100%, 50%, 0.4),
+        0 0 40px hsla(180, 100%, 50%, 0.2);
+    animation: slideText 10s linear infinite;
+}
+
+.banner-text div {
+    white-space: nowrap;
+    margin-bottom: 0.5rem;
+}
+
+@keyframes slideText {
+    0% {
+        transform: translateX(100%);
+    }
+    50% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+.controls-container {
+    border-radius: 0.75rem;
+    border: 1px solid hsl(220, 15%, 25%);
+    background: hsla(220, 20%, 15%, 0.5);
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    backdrop-filter: blur(10px);
+}
+
+.controls-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.controls-label {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: hsl(180, 100%, 90%);
+}
+
+.speed-display {
+    color: hsl(180, 100%, 50%);
+    font-family: 'Courier New', monospace;
+    font-size: 1.25rem;
+}
+
+.slider {
+    width: 100%;
+    height: 8px;
+    border-radius: 4px;
+    background: hsl(220, 15%, 25%);
+    outline: none;
+    cursor: pointer;
+    margin-bottom: 1rem;
+}
+
+.slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: hsl(180, 100%, 50%);
+    cursor: pointer;
+    box-shadow: 0 0 10px hsla(180, 100%, 50%, 0.5);
+}
+
+.slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: hsl(180, 100%, 50%);
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 0 10px hsla(180, 100%, 50%, 0.5);
+}
+
+.slider-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.875rem;
+    color: hsl(180, 20%, 60%);
+}
+
+.info-container {
+    border-radius: 0.75rem;
+    border: 1px solid hsl(220, 15%, 25%);
+    background: hsla(220, 20%, 15%, 0.3);
+    padding: 1.5rem;
+    backdrop-filter: blur(10px);
+}
+
+.info-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: hsl(180, 100%, 90%);
+}
+
+.info-list {
+    list-style: none;
+    color: hsl(180, 20%, 60%);
+}
+
+.info-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.info-list .check {
+    color: hsl(180, 100%, 50%);
+}
+
+@media (max-width: 768px) {
+    .banner-text {
+        font-size: 2rem;
+    }
+    
+    body {
+        padding: 1rem;
+    }
+    
+    .banner-container {
+        padding: 2rem;
+    }
+}
