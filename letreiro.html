@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letreiro Animado - Frase Motivacional</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Banner Container -->
+        <div class="banner-container">
+            <div class="banner-text" id="bannerText">
+                <div>Acredite em você mesmo e tudo será possível!</div>
+                <div>O sucesso é a soma de pequenos esforços repetidos dia após dia.</div>
+            </div>
+        </div>
+
+        <!-- Speed Control -->
+        <div class="controls-container">
+            <div class="controls-header">
+                <label class="controls-label">Velocidade do Letreiro</label>
+                <span class="speed-display" id="speedDisplay">10s</span>
+            </div>
+            <input 
+                type="range" 
+                min="3" 
+                max="20" 
+                value="10" 
+                step="1" 
+                class="slider" 
+                id="speedSlider"
+            >
+            <div class="slider-labels">
+                <span>Rápido (3s)</span>
+                <span>Lento (20s)</span>
+            </div>
+        </div>
+
+        <!-- Info Card -->
+        <div class="info-container">
+            <h3 class="info-title">Especificações do Letreiro</h3>
+            <ul class="info-list">
+                <li>
+                    <span class="check">✓</span>
+                    Movimento horizontal da esquerda para direita e volta
+                </li>
+                <li>
+                    <span class="check">✓</span>
+                    Texto motivacional deslizante
+                </li>
+                <li>
+                    <span class="check">✓</span>
+                    Dimensões e espaçamento definidos
+                </li>
+                <li>
+                    <span class="check">✓</span>
+                    Velocidade ajustável em tempo real
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
